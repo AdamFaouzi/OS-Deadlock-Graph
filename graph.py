@@ -42,10 +42,8 @@ class ResourceGraph:
     
     def request_resource(self, thread, resource):
         if resource not in self.allocated:
-            # Resource is free → assign
             self.assign_resource(resource, thread)
         else:
-            # Resource is busy → thread waits
             self.add_edge(thread, resource)
             self.waiting.setdefault(resource, []).append(thread)
             print("{} requests {}".format(thread, resource))
