@@ -1,0 +1,4 @@
+T1 requests R1
+R1 assigned T2
+T2 requests R2
+R2 assigned T1
